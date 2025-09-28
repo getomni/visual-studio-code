@@ -48,6 +48,11 @@
                 "label": "Omni",
                 "uiTheme": "vs-dark",
                 "path": "./theme/omni.json"
+            },
+            {
+                "label": "Omni (No italic)",
+                "uiTheme": "vs-dark",
+                "path": "./theme/omni-no-italic.json"
             }
         ]
     },
